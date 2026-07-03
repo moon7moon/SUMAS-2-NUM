@@ -33,23 +33,7 @@ app.post('/sumar', (req, res) => { // http://localhost/sumar
 
 
 
-app.post("/sumar", (req, res) => {
-  const { num1, num2 } = req.body;
 
-  if (num1 === undefined || num2 === undefined || num1 === "" || num2 === "") {
-    return res.status(400).json({ error: "Faltan números para sumar" });
-  }
-
-  const first = Number(num1);
-  const second = Number(num2);
-
-  if (Number.isNaN(first) || Number.isNaN(second)) {
-    return res.status(400).json({ error: "Debes enviar números válidos" });
-  }
-
-  const resultado = first + second;
-  res.json({ resultado });
-});
 
 app.listen(port, () => {
   console.log(`Server listening on port ${port}`);
