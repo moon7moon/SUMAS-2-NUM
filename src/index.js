@@ -13,10 +13,7 @@ app.use(express.urlencoded({ extended: false }));
 app.use(express.json());
 app.use(cors());
 
-app.get("/", (req, res) => {
-  res.json({ title: "Hola mundo" });
-});
-
+// Endpoint para sumar dos números
 app.post("/sumar", (req, res) => {
   const { num1, num2 } = req.body;
 
